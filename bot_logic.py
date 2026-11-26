@@ -1,0 +1,7 @@
+import random
+def flip_coin():
+    flip = random.randint(0, 1)
+    if flip == 0:
+        return "Cara"
+    else:
+        return "Coroa"
